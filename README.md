@@ -23,7 +23,7 @@
 ## About me
 
 - 💼 **Java Developer** in Germany: backend systems, data migration and system integration (SOAP, REST, OpenAPI) on a document-management platform
-- 🎓 **M.Sc. Computer Science** (part-time) at FernUniversität in Hagen · B.Sc. Computer Science, THM Gießen
+- 🎓 **B.Sc. Computer Science**, THM Gießen
 - 🤖 Building with **Spring Boot 4, Spring Modulith and Spring AI**, and with an **agent-based workflow in Claude Code** (sub-agents, hooks, custom skills, MCP)
 - 🌱 Currently exploring: **Model Context Protocol (MCP)**, LLMs in production, modular monoliths
 - 🌐 Portfolio: **[cedric.ndong.de](https://cedric.ndong.de)**
